@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /teach
+Disallow: /admin
+Disallow: /lesson/
+Disallow: /book/
